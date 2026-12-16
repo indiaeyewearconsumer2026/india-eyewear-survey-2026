@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 const GOOGLE_SHEETS_WEBHOOK_URL =
-  "https://script.google.com/macros/s/AKfycbwx4Cm9pzxZqZSKhML55ZSmI3VzAZjnE9ODp-lxvKNfjXCrpmOUzwhqnYO7tYZyC16D/exec";
+  https://script.google.com/macros/s/AKfycbxbvDhxt5hejNhKA_Az1iqOzxNPJZ-ihRlnviZsTmrt_W_507Hml1fj7Lki10nEy51d/exec
 
 const HERO_IMAGE_URL =
   "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1400&q=85";
