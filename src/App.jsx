@@ -150,6 +150,8 @@ const BASE_TRANSLATIONS = {
       q29: "What additional products or services would you like an optical store to offer?",
       q30: "What brands, products or services would you like to see more of in your city?",
       q31: "What is one improvement you would like to see in optical stores in India?",
+      q32: "Who usually conducts your eye check-ups?",
+      q33: "How often do you use contact lenses?",
     },
     options: {
       "Andhra Pradesh": "Andhra Pradesh",
@@ -337,6 +339,20 @@ const BASE_TRANSLATIONS = {
       "Online appointment booking": "Online appointment booking",
       "Membership and loyalty benefits": "Membership and loyalty benefits",
       "More international brands": "More international brands",
+      "Qualified optometrist or ophthalmologist (eye doctor)":
+        "Qualified optometrist or ophthalmologist (eye doctor)",
+      "Optical store staff or salesperson":
+        "Optical store staff or salesperson",
+      "General physician or family doctor":
+        "General physician or family doctor",
+      "I check myself or do not get eye check-ups":
+        "I check myself or do not get eye check-ups",
+      "Daily (every day)": "Daily (every day)",
+      "A few times a week": "A few times a week",
+      "Occasionally / for special occasions":
+        "Occasionally / for special occasions",
+      "I used to wear them, not anymore": "I used to wear them, not anymore",
+      "Never used contact lenses": "Never used contact lenses",
     },
   },
   hi: {
@@ -1622,6 +1638,32 @@ const QUESTIONS = [
     sectionKey: "s7",
     type: "long_text",
     mandatory: false,
+  },
+  {
+    id: "q32",
+    sectionKey: "s7",
+    type: "single",
+    mandatory: true,
+    options: [
+      "Qualified optometrist or ophthalmologist (eye doctor)",
+      "Optical store staff or salesperson",
+      "General physician or family doctor",
+      "I check myself or do not get eye check-ups",
+      "Other",
+    ],
+  },
+  {
+    id: "q33",
+    sectionKey: "s2",
+    type: "single",
+    mandatory: true,
+    options: [
+      "Daily (every day)",
+      "A few times a week",
+      "Occasionally / for special occasions",
+      "I used to wear them, not anymore",
+      "Never used contact lenses",
+    ],
   },
 ];
 
